@@ -1,6 +1,6 @@
 Welcome to the cours2018 wiki!
 
-* [les bases](Les Bases)
+* [les bases](les Bases)
 * [Data](data)
 * [Sécurité](securite)
 * [Neutralité](neutralite)
